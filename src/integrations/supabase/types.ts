@@ -21,6 +21,7 @@ export type Database = {
           id: number
           status: string
         }
+        ComputedFields: never
         Insert: {
           additional_info?: Json | null
           checked_at?: string | null
@@ -46,6 +47,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           demo_balance?: number
@@ -83,6 +85,7 @@ export type Database = {
           to_chain: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           asset?: string
@@ -125,6 +128,7 @@ export type Database = {
           requires_verification: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -165,6 +169,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           asset?: string
@@ -210,6 +215,7 @@ export type Database = {
           site_url: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           alert_type: string
           created_at?: string
@@ -247,6 +253,7 @@ export type Database = {
           recorded_at: string
           site_url: string
         }
+        ComputedFields: never
         Insert: {
           clicks?: number
           ctr?: number
@@ -284,6 +291,7 @@ export type Database = {
           traffic_drop_pct: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           alert_coverage?: boolean
           alert_rank_drop?: boolean
@@ -328,6 +336,7 @@ export type Database = {
           total_clicks: number | null
           total_impressions: number | null
         }
+        ComputedFields: never
         Insert: {
           avg_ctr?: number | null
           avg_position?: number | null
@@ -369,6 +378,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -423,6 +433,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email_notifications?: boolean
@@ -462,6 +473,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           action_url?: string | null
           created_at?: string
@@ -498,6 +510,7 @@ export type Database = {
           open_positions: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_mode?: string
           balance: number
@@ -532,6 +545,7 @@ export type Database = {
           username: string | null
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           email?: string | null
@@ -565,6 +579,7 @@ export type Database = {
           created_at: string
           id: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: number
@@ -598,6 +613,7 @@ export type Database = {
           time_to_target: string | null
           time_to_tp: string | null
         }
+        ComputedFields: never
         Insert: {
           closed_at?: string | null
           created_at?: string | null
@@ -691,6 +707,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_mode?: string
           chain_position_id?: number | null
@@ -792,6 +809,7 @@ export type Database = {
           timeframe: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           confidence: number
           created_at?: string
@@ -850,6 +868,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           bucket_id: string
           created_at?: string
@@ -885,6 +904,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -910,6 +930,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           address: string
           chain_id?: number | null
@@ -948,6 +969,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           asset?: string
@@ -1015,6 +1037,7 @@ export type Database = {
           trade_status: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
